@@ -1,7 +1,9 @@
-create database SpringBootMVC;
+create database emp;
+use emp;
+CREATE TABLE employee (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  emp_name VARCHAR(100),
+  dept_name VARCHAR(100)
+);
 
-use SpringBootMVC;
-
-create table students(id int primary key auto_increment, username
- varchar(255), email varchar(255), address varchar(255), password varchar(255));
-select * from students;
+select * from employee;
